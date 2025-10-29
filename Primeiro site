@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juan Ximenes — Meu Site Pessoal</title>
+  <meta name="description" content="Sou Juan Ximenes — curioso por tecnologia e aprendendo programação. Este é meu site pessoal com informações de contato.">
+  <meta name="author" content="Juan Ximenes">
+  <meta name="theme-color" content="#0077ff">
+  <link rel="icon" href="https://via.placeholder.com/32" type="image/png">
+
+  <style>
+    :root{
+      --primary:#0077ff;
+      --primary-dark:#005fcc;
+      --bg:#f4f6f8;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --radius:12px;
+    }
+
+    *{box-sizing:border-box}
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family:Inter, Arial, sans-serif;
+      background-color:var(--bg);
+      color:#111827;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .page{
+      min-height:100%;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+    }
+
+    header{
+      width:100%;
+      background:linear-gradient(90deg,var(--primary),#2a8bff);
+      color:white;
+      padding:36px 16px;
+      text-align:center;
+    }
+
+    .container{
+      width:100%;
+      max-width:920px;
+      margin: -60px 16px 32px;
+      padding:24px;
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 6px 24px rgba(16,24,40,0.06);
+    }
+
+    .hero{
+      display:flex;
+      gap:24px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .avatar{
+      flex:0 0 150px;
+      width:150px;
+      height:150px;
+      border-radius:50%;
+      overflow:hidden;
+      background:linear-gradient(180deg, #eaf2ff, #fff);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow:0 6px 18px rgba(2,6,23,0.08);
+    }
+
+    .avatar img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+    }
+
+    .hero-text{
+      flex:1 1 240px;
+      text-align:left;
+    }
+
+    h1{
+      font-size:22px;
+      margin:0 0 8px;
+    }
+
+    h2{
+      font-size:18px;
+      margin:0 0 12px;
+      color:var(--muted);
+      font-weight:600;
+    }
+
+    p{
+      margin:0 0 12px;
+      line-height:1.5;
+      color:#374151;
+    }
+
+    .actions{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      flex-wrap:wrap;
+    }
+
+    .btn{
+      background:var(--primary);
+      color:white;
+      border:none;
+      padding:10px 18px;
+      border-radius:999px;
+      cursor:pointer;
+      font-weight:600;
+      text-decoration:none;
+    }
+
+    .btn:focus{
+      outline:3px solid rgba(0,119,255,0.18);
+      outline-offset:2px;
+    }
+
+    .btn.secondary{
+      background:transparent;
+      color:var(--primary);
+      border:2px solid rgba(0,119,255,0.12);
+    }
+
+    .content{
+      margin-top:20px;
+    }
+
+    /* Contact form */
+    .contact{
+      margin-top:20px;
+      display:grid;
+      gap:12px;
+    }
+
+    label{
+      font-size:13px;
+      color:#374151;
+      display:block;
+      margin-bottom:6px;
+    }
+
+    input[type="text"], input[type="email"], textarea{
+      width:100%;
+      padding:10px 12px;
+      border-radius:10px;
+      border:1px solid #e6e9ee;
+      background:#fff;
+      font-size:14px;
+      color:#111827;
+    }
+
+    textarea{min-height:120px; resize:vertical}
+
+    .note{
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    footer{
+      width:100%;
+      margin-top:auto;
+      background:#0f1724;
+      color:#cbd5e1;
+      padding:16px 8px;
+      text-align:center;
+      font-size:14px;
+    }
+
+    @media (max-width:640px){
+      .hero{justify-content:center; text-align:center}
+      .hero-text{text-align:center}
+      .container{margin:-40px 12px 20px;padding:16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header role="banner" aria-label="Cabeçalho do site">
+      <h1>Bem-vindo ao meu site</h1>
+      <p class="note" aria-hidden="true">Juan Ximenes — tecnologia, curiosidade e programação</p>
+    </header>
+
+    <main class="container" role="main" aria-labelledby="intro-title">
+      <section class="hero" aria-labelledby="intro-title">
+        <div class="avatar" aria-hidden="false">
+          <img src="https://via.placeholder.com/300" alt="Foto de Juan Ximenes">
+        </div>
+
+        <div class="hero-text">
+          <h2 id="intro-title">Olá — eu sou Juan Ximenes</h2>
+          <p>Sou uma pessoa curiosa que gosta de tecnologia e está aprendendo programação. Este é meu primeiro site simples, criado para compartilhar quem sou e como entrar em contato.</p>
+
+          <div class="actions" role="group" aria-label="Ações principais">
+            <a class="btn" href="#contact">Entrar em contato</a>
+            <a class="btn secondary" href="#" onclick="toggleTheme(event)">Alternar tema</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content" aria-labelledby="about-title">
+        <h3 id="about-title" style="margin-top:18px">Sobre</h3>
+        <p>Gosto de aprender novas tecnologias, criar pequenos projetos e compartilhar conhecimento. Estou estudando HTML, CSS e JavaScript, e praticando com projetos simples como este site.</p>
+
+        <div id="contact" class="contact" aria-labelledby="contact-title">
+          <h3 id="contact-title">Contato</h3>
+          <p class="note">Use o formulário abaixo para me enviar uma mensagem. Para envio real, integre com um backend ou serviço (Formspree, Netlify Forms, etc.).</p>
+
+          <form id="contact-form" novalidate>
+            <div>
+              <label for="name">Nome</label>
+              <input id="name" name="name" type="text" required placeholder="Seu nome">
+            </div>
+
+            <div>
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" required placeholder="seu@exemplo.com">
+            </div>
+
+            <div>
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" required placeholder="Escreva sua mensagem..."></textarea>
+            </div>
+
+            <div style="display:flex;gap:8px;align-items:center;">
+              <button class="btn" type="submit">Enviar mensagem</button>
+              <button class="btn secondary" type="button" onclick="clearForm()">Limpar</button>
+            </div>
+
+            <p id="form-status" class="note" aria-live="polite" style="margin-top:8px"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer role="contentinfo">
+      <p>© 2025 — Criado por Juan Ximenes</p>
+    </footer>
+  </div>
+
+  <script>
+    // Pequenas interações: validação simples e mensagem de sucesso.
+    const form = document.getElementById('contact-form');
+    const status = document.getElementById('form-status');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      status.textContent = '';
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+
+      if(!name || !email || !message){
+        status.textContent = 'Por favor, preencha todos os campos.';
+        status.style.color = '#b91c1c';
+        return;
+      }
+
+      // Aqui você pode enviar os dados para um endpoint (fetch).
+      // Por enquanto, mostramos uma confirmação local.
+      status.textContent = 'Obrigado! Sua mensagem foi recebida (simulada).';
+      status.style.color = '#065f46';
+      form.reset();
+    });
+
+    function clearForm(){
+      form.reset();
+      status.textContent = '';
+    }
+
+    // Alterna um tema simples (somente demonstração local)
+    function toggleTheme(e){
+      e.preventDefault();
+      const root = document.documentElement;
+      const current = root.style.getPropertyValue('--bg');
+      if(current === 'var(--bg)' || !current){
+        // aplicar modo escuro simples
+        document.body.style.backgroundColor = '#0b0f1a';
+        document.querySelector('.container').style.background = '#071022';
+        document.querySelector('.container').style.color = '#e6eef8';
+      } else {
+        document.body.style.backgroundColor = '';
+        document.querySelector('.container').style.background = '';
+        document.querySelector('.container').style.color = '';
+      }
+    }
+  </script>
+
+  <!-- JSON-LD for basic structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Juan Ximenes",
+    "description": "Pessoa curiosa por tecnologia, aprendendo programação.",
+    "url": "",
+    "sameAs": []
+  }
+  </script>
+</body>
+</html>
